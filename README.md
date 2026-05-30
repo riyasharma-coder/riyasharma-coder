@@ -50,22 +50,6 @@ Community item exchange platform promoting sustainability.
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=riyasharma-coder&show_icons=true&theme=tokyonight" alt="stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=riyasharma-coder&theme=tokyonight" alt="streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=riyasharma-coder&layout=compact&theme=tokyonight" alt="languages" />
-</p>
-
----
-
 ## 🌐 Connect With Me
 
 <p align="left">
